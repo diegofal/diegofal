@@ -1,0 +1,21 @@
+[![Diego Falciola · Buenos Aires, US hours · I get products live.](banner.png)](https://diegofalciola.com/)
+
+I'm **Diego Falciola**, a senior full-stack engineer in Buenos Aires. I work US hours.
+
+Through Agility IO, I lead engineering on the operations platform for a US maternal health company. I sit down with care teams, watch how they do a task by hand, then build a first version and roll it out to a few people. I come back to see what they're still doing by hand.
+
+## Two tools I built in Go
+
+**[ccswitch](https://github.com/diegofal/ccswitch)** · Which Claude Code account am I using, and when does its limit reset? I wanted the answer in my status line. Now I can check usage and switch accounts from the tray or CLI, too.
+
+[See the tray menu](https://github.com/diegofal/ccswitch/blob/main/docs/tray-menu.png) · [Install ccswitch](https://github.com/diegofal/ccswitch#install)
+
+**[runwatch](https://github.com/diegofal/runwatch)** · Why is my build still waiting? One Windows dashboard shows what's queued, which self-hosted GitHub Actions runners are busy, and live output from each job.
+
+[See the dashboard](https://github.com/diegofal/runwatch/blob/main/docs/img/dashboard-now.png) · [Try the demo without a runner](https://github.com/diegofal/runwatch#try-it-in-one-minute-no-runners-needed)
+
+## Work with me
+
+I build products in TypeScript, Python and C#. I'm open to remote senior full-stack, product engineering and forward deployed roles.
+
+[Website](https://diegofalciola.com/) · [CV](https://diegofalciola.com/cv) · [LinkedIn](https://www.linkedin.com/in/diegofalciola/) · [Email](mailto:diego.falciola@gmail.com)
